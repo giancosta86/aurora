@@ -16,6 +16,7 @@
 
     <modules>
         <module>scala-base</module>
+        <module>scala-base/giancosta86</module>
     </modules>
 
     <build>
