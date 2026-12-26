@@ -15,6 +15,30 @@
         <scala.version>2.11.8</scala.version>
     </properties>
 
+    <url>https://github.com/giancosta86/aurora</url>
+
+    <licenses>
+        <license>
+            <name>MIT</name>
+            <url>https://opensource.org/license/mit/</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <name>Gianluca Costa</name>
+            <email>gianluca@gianlucacosta.info</email>
+            <url>https://gianlucacosta.info/</url>
+        </developer>
+    </developers>
+
+    <scm>
+        <connection>scm:git:git://github.com/giancosta86/aurora</connection>
+        <developerConnection>scm:git:ssh://github.com:giancosta86/aurora.git</developerConnection>
+        <url>https://github.com/giancosta86/aurora/tree/main</url>
+    </scm>
+
     <dependencies>
         <dependency>
             <groupId>org.scala-lang</groupId>
