@@ -1,0 +1,49 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd"
+
+         child.project.url.inherit.append.path="false">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>info.gianlucacosta.aurora</groupId>
+        <artifactId>scala-base</artifactId>
+        <version>10.0.0-SNAPSHOT</version>
+    </parent>
+
+    <properties>
+        <github.project>aurora</github.project>
+    </properties>
+
+    <artifactId>scala-base-giancosta86</artifactId>
+    <packaging>pom</packaging>
+
+    <description>Basic project for Scala - customized for Gianluca Costa</description>
+
+    <url>https://github.com/giancosta86/${github.project}</url>
+
+    <developers>
+        <developer>
+            <name>Gianluca Costa</name>
+            <email>gianluca@gianlucacosta.info</email>
+            <url>https://gianlucacosta.info/</url>
+        </developer>
+    </developers>
+
+    <licenses>
+        <license>
+            <name>MIT</name>
+            <url>https://opensource.org/license/mit/</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <scm
+            child.scm.connection.inherit.append.path="false"
+            child.scm.developerConnection.inherit.append.path="false"
+            child.scm.url.inherit.append.path="false">
+        <connection>scm:git:git://github.com/giancosta86/${github.project}</connection>
+        <developerConnection>scm:git:ssh://github.com:giancosta86/${github.project}.git</developerConnection>
+        <url>https://github.com/giancosta86/${github.project}/tree/main</url>
+    </scm>
+</project>
